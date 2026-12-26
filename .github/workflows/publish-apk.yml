@@ -3,44 +3,141 @@ name: Publish BibleScan SOAP Debug APK
 on:
   push:
     branches: [ main ]
-    paths:
-      - 'apk-distribution/app-debug.apk'
-      - 'apk-distribution/app-debug.apk.sha256'
-      - 'apk-distribution/BUILD-INFO.txt'
-      - '.github/workflows/publish-apk.yml'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  publish-apk:
+  build-and-publish-apk:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Verify prebuilt APK and SHA-256 checksum
+      - name: Set up Java (Temurin 21)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Check for Gradle wrapper
+        id: check_wrapper
+        run: |
+          if [ -f "./gradlew" ] && [ -f "./gradle/wrapper/gradle-wrapper.jar" ]; then
+            echo "has_wrapper=true" >> "$GITHUB_OUTPUT"
+            chmod +x ./gradlew
+          else
+            echo "has_wrapper=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Gradle (matching project version 9.3.1)
+        if: steps.check_wrapper.outputs.has_wrapper == 'false'
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.3.1'
+
+      - name: Ensure Android SDK licenses and required platform
+        run: |
+          SDK_DIR="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-}}"
+          if [ -z "$SDK_DIR" ] || [ ! -d "$SDK_DIR" ]; then
+            echo "Error: Android SDK directory not found on runner." >&2
+            exit 1
+          fi
+          SDKMANAGER="$(find "$SDK_DIR/cmdline-tools" -type f -name sdkmanager 2>/dev/null | sort -V | tail -n 1 || true)"
+          if [ -z "$SDKMANAGER" ]; then
+            SDKMANAGER="$(command -v sdkmanager || true)"
+          fi
+          if [ -n "$SDKMANAGER" ]; then
+            yes | "$SDKMANAGER" --licenses > /dev/null || true
+            if [ ! -d "$SDK_DIR/build-tools/37.0.0" ]; then
+              "$SDKMANAGER" "build-tools;37.0.0" || true
+            fi
+            if [ ! -d "$SDK_DIR/platforms/android-37.0" ] && [ ! -d "$SDK_DIR/platforms/android-37" ]; then
+              "$SDKMANAGER" "platforms;android-37.0" || "$SDKMANAGER" "platforms;android-37" || true
+            fi
+          fi
+
+      - name: Prepare debug signing keystore
+        run: |
+          if [ ! -f "./debug.keystore" ]; then
+            if [ -s "./debug.keystore.base64" ]; then
+              tr -d '\r\n ' < ./debug.keystore.base64 | base64 -d > ./debug.keystore
+              echo "Restored debug.keystore from debug.keystore.base64."
+            else
+              KEYSTORE_STORE_VALUE="$(awk '/create\("debugConfig"\)/{f=1} f && /storePassword/{print; exit}' app/build.gradle.kts | sed -n 's/.*"\([^"]*\)".*/\1/p')"
+              KEYSTORE_ALIAS_VALUE="$(awk '/create\("debugConfig"\)/{f=1} f && /keyAlias/{print; exit}' app/build.gradle.kts | sed -n 's/.*"\([^"]*\)".*/\1/p')"
+              KEYSTORE_KEY_VALUE="$(awk '/create\("debugConfig"\)/{f=1} f && /keyPassword/{print; exit}' app/build.gradle.kts | sed -n 's/.*"\([^"]*\)".*/\1/p')"
+              keytool -genkeypair -v \
+                -keystore ./debug.keystore \
+                -storepass "$KEYSTORE_STORE_VALUE" \
+                -alias "$KEYSTORE_ALIAS_VALUE" \
+                -keypass "$KEYSTORE_KEY_VALUE" \
+                -keyalg RSA \
+                -keysize 2048 \
+                -validity 10000 \
+                -dname "CN=Android Debug,O=Android,C=US"
+              echo "Generated temporary debug.keystore matching app/build.gradle.kts."
+            fi
+          fi
+
+      - name: Build debug APK
+        run: |
+          if [ "${{ steps.check_wrapper.outputs.has_wrapper }}" = "true" ]; then
+            ./gradlew --no-daemon :app:assembleDebug
+          else
+            gradle --no-daemon :app:assembleDebug
+          fi
+
+      - name: Locate APK and generate SHA-256 checksum
+        id: prepare_apk
         run: |
           set -euo pipefail
-          test -f apk-distribution/app-debug.apk
-          test -f apk-distribution/app-debug.apk.sha256
-          test -f apk-distribution/BUILD-INFO.txt
-          cd apk-distribution
+          APK_SOURCE="app/build/outputs/apk/debug/app-debug.apk"
+          if [ ! -f "$APK_SOURCE" ]; then
+            APK_SOURCE="$(find app/build/outputs/apk -type f -name 'app-debug.apk' | head -n 1 || true)"
+          fi
+          if [ -z "$APK_SOURCE" ] || [ ! -s "$APK_SOURCE" ]; then
+            echo "Error: Built app-debug.apk not found or empty." >&2
+            exit 1
+          fi
+          mkdir -p release-assets
+          cp "$APK_SOURCE" release-assets/app-debug.apk
+          test -s release-assets/app-debug.apk
+          cd release-assets
+          sha256sum app-debug.apk > app-debug.apk.sha256
           sha256sum -c app-debug.apk.sha256
-          ls -lh app-debug.apk
+          APK_SHA256="$(cut -d' ' -f1 app-debug.apk.sha256)"
+          APK_SIZE="$(wc -c < app-debug.apk | tr -d ' ')"
+          echo "sha256=$APK_SHA256" >> "$GITHUB_OUTPUT"
+          echo "size_bytes=$APK_SIZE" >> "$GITHUB_OUTPUT"
+          ls -lh app-debug.apk app-debug.apk.sha256
 
-      - name: Publish or update permanent latest GitHub Release
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: latest
-          name: BibleScan SOAP — Latest Debug APK
-          body_path: apk-distribution/BUILD-INFO.txt
-          draft: false
-          prerelease: false
-          make_latest: true
-          files: |
-            apk-distribution/app-debug.apk
-            apk-distribution/app-debug.apk.sha256
-            apk-distribution/BUILD-INFO.txt
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          APK_SHA256: ${{ steps.prepare_apk.outputs.sha256 }}
+          APK_SIZE: ${{ steps.prepare_apk.outputs.size_bytes }}
+        run: |
+          set -euo pipefail
+          RELEASE_TAG="latest"
+          RELEASE_TITLE="BibleScan SOAP — Latest Debug APK"
+          RELEASE_NOTES="$(printf 'Automated debug APK build from commit %s.\n\n- Asset: app-debug.apk (%s bytes)\n- SHA-256: %s\n' "${GITHUB_SHA}" "${APK_SIZE}" "${APK_SHA256}")"
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release upload "$RELEASE_TAG" \
+              release-assets/app-debug.apk \
+              release-assets/app-debug.apk.sha256 \
+              --clobber
+            gh release edit "$RELEASE_TAG" \
+              --latest \
+              --title "$RELEASE_TITLE" \
+              --notes "$RELEASE_NOTES"
+          else
+            gh release create "$RELEASE_TAG" \
+              release-assets/app-debug.apk \
+              release-assets/app-debug.apk.sha256 \
+              --latest \
+              --title "$RELEASE_TITLE" \
+              --notes "$RELEASE_NOTES"
+          fi
