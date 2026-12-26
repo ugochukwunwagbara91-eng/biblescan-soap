@@ -1,0 +1,222 @@
+{
+  "entities": {
+    "SoapEntry": {
+      "title": "SoapEntry",
+      "description": "A user's personal SOAP Bible study journal entry synced from local Room storage.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "reference": {
+          "type": "string",
+          "description": "Canonical Bible reference, e.g. John 3:16."
+        },
+        "book": {
+          "type": "string",
+          "description": "Canonical Bible book name."
+        },
+        "chapter": {
+          "type": "integer",
+          "description": "Chapter number."
+        },
+        "verseStart": {
+          "type": "integer",
+          "description": "Starting verse number."
+        },
+        "verseEnd": {
+          "type": "integer",
+          "description": "Ending verse number."
+        },
+        "scriptureText": {
+          "type": "string",
+          "description": "Scripture text studied."
+        },
+        "observationGuide": {
+          "type": "string",
+          "description": "Structured offline Observation prompt/guide."
+        },
+        "observationNote": {
+          "type": "string",
+          "description": "User's personal Observation note."
+        },
+        "applicationGuide": {
+          "type": "string",
+          "description": "Structured offline Application prompt/guide."
+        },
+        "applicationNote": {
+          "type": "string",
+          "description": "User's personal Application commitment."
+        },
+        "prayerGuide": {
+          "type": "string",
+          "description": "Structured offline Prayer guide."
+        },
+        "prayerNote": {
+          "type": "string",
+          "description": "User's personal Prayer."
+        },
+        "contextSummary": {
+          "type": "string",
+          "description": "Historical and literary context summary."
+        },
+        "keyWords": {
+          "type": "string",
+          "description": "Key theological words summary."
+        },
+        "godCharacter": {
+          "type": "string",
+          "description": "What the passage reveals about God's character."
+        },
+        "promiseOrCommand": {
+          "type": "string",
+          "description": "Promise or command highlighted in the passage."
+        },
+        "source": {
+          "type": "string",
+          "enum": ["Camera", "Gallery", "Manual", "Daily"],
+          "description": "How the verse was opened."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set on creation via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "reference",
+        "book",
+        "chapter",
+        "verseStart",
+        "verseEnd",
+        "scriptureText",
+        "source",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FavoriteVerse": {
+      "title": "FavoriteVerse",
+      "description": "A bookmarked Scripture verse saved by the user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "reference": {
+          "type": "string",
+          "description": "Canonical Bible reference."
+        },
+        "book": {
+          "type": "string",
+          "description": "Canonical Bible book name."
+        },
+        "chapter": {
+          "type": "integer",
+          "description": "Chapter number."
+        },
+        "verseStart": {
+          "type": "integer",
+          "description": "Starting verse number."
+        },
+        "verseEnd": {
+          "type": "integer",
+          "description": "Ending verse number."
+        },
+        "scriptureText": {
+          "type": "string",
+          "description": "Verse text."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set on creation via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "reference",
+        "book",
+        "chapter",
+        "verseStart",
+        "verseEnd",
+        "scriptureText",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserStats": {
+      "title": "UserStats",
+      "description": "Synced reading streak and total study metrics for a user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "currentStreak": {
+          "type": "integer",
+          "description": "Current daily study streak."
+        },
+        "bestStreak": {
+          "type": "integer",
+          "description": "Longest daily study streak achieved."
+        },
+        "totalStudies": {
+          "type": "integer",
+          "description": "Total saved SOAP studies."
+        },
+        "lastStudyEpochDay": {
+          "type": "integer",
+          "description": "Epoch day index of last completed study."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set on creation via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "currentStreak",
+        "bestStreak",
+        "totalStudies",
+        "lastStudyEpochDay",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/soap_entries/{entryId}": {
+      "schema": { "$ref": "#/entities/SoapEntry" },
+      "description": "Per-user cloud backup of SOAP journal entries."
+    },
+    "/users/{userId}/favorites/{favoriteId}": {
+      "schema": { "$ref": "#/entities/FavoriteVerse" },
+      "description": "Per-user cloud backup of favorite verses."
+    },
+    "/users/{userId}/profile/{docId}": {
+      "schema": { "$ref": "#/entities/UserStats" },
+      "description": "Per-user reading streak statistics document (docId = stats)."
+    }
+  }
+}

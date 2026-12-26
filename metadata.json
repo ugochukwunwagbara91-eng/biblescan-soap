@@ -1,0 +1,6 @@
+{
+  "name": "BibleScan SOAP",
+  "description": "Scan Bible pages offline with your camera, read KJV scripture, and reflect daily using the SOAP study method.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

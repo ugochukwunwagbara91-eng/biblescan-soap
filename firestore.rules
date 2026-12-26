@@ -1,0 +1,177 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidTimestamp(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    function isValidOptionalString(data, key, maxLen) {
+      return !(key in data) || (data[key] is string && data[key].size() <= maxLen);
+    }
+
+    function isValidSoapEntry(data, userId) {
+      return data.userId is string && data.userId == userId &&
+        data.reference is string && data.reference.size() >= 1 && data.reference.size() <= 80 &&
+        data.book is string && data.book.size() >= 1 && data.book.size() <= 40 &&
+        data.chapter is int && data.chapter >= 1 && data.chapter <= 150 &&
+        data.verseStart is int && data.verseStart >= 1 && data.verseStart <= 176 &&
+        data.verseEnd is int && data.verseEnd >= data.verseStart && data.verseEnd <= 176 &&
+        data.scriptureText is string && data.scriptureText.size() >= 1 && data.scriptureText.size() <= 8000 &&
+        data.source is string && data.source in ['Camera', 'Gallery', 'Manual', 'Daily'] &&
+        isValidOptionalString(data, 'observationGuide', 4000) &&
+        isValidOptionalString(data, 'observationNote', 4000) &&
+        isValidOptionalString(data, 'applicationGuide', 4000) &&
+        isValidOptionalString(data, 'applicationNote', 4000) &&
+        isValidOptionalString(data, 'prayerGuide', 4000) &&
+        isValidOptionalString(data, 'prayerNote', 4000) &&
+        isValidOptionalString(data, 'contextSummary', 2000) &&
+        isValidOptionalString(data, 'keyWords', 2000) &&
+        isValidOptionalString(data, 'godCharacter', 1000) &&
+        isValidOptionalString(data, 'promiseOrCommand', 1000) &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidFavoriteVerse(data, userId) {
+      return data.userId is string && data.userId == userId &&
+        data.reference is string && data.reference.size() >= 1 && data.reference.size() <= 80 &&
+        data.book is string && data.book.size() >= 1 && data.book.size() <= 40 &&
+        data.chapter is int && data.chapter >= 1 && data.chapter <= 150 &&
+        data.verseStart is int && data.verseStart >= 1 && data.verseStart <= 176 &&
+        data.verseEnd is int && data.verseEnd >= data.verseStart && data.verseEnd <= 176 &&
+        data.scriptureText is string && data.scriptureText.size() >= 1 && data.scriptureText.size() <= 8000 &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidUserStats(data, userId) {
+      return data.userId is string && data.userId == userId &&
+        data.currentStreak is int && data.currentStreak >= 0 && data.currentStreak <= 100000 &&
+        data.bestStreak is int && data.bestStreak >= 0 && data.bestStreak <= 100000 &&
+        data.totalStudies is int && data.totalStudies >= 0 && data.totalStudies <= 1000000 &&
+        data.lastStudyEpochDay is int && data.lastStudyEpochDay >= -1 && data.lastStudyEpochDay <= 1000000 &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    match /users/{userId}/soap_entries/{entryId} {
+      allow list: if isOwner(userId);
+      allow get: if isOwner(userId) && isValidId(entryId);
+
+      allow create: if isOwner(userId) &&
+        isValidId(entryId) &&
+        incoming().keys().hasAll([
+          'userId', 'reference', 'book', 'chapter', 'verseStart', 'verseEnd',
+          'scriptureText', 'source', 'createdAt', 'updatedAt'
+        ]) &&
+        incoming().keys().hasOnly([
+          'userId', 'reference', 'book', 'chapter', 'verseStart', 'verseEnd',
+          'scriptureText', 'observationGuide', 'observationNote',
+          'applicationGuide', 'applicationNote', 'prayerGuide', 'prayerNote',
+          'contextSummary', 'keyWords', 'godCharacter', 'promiseOrCommand',
+          'source', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidSoapEntry(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+        isValidId(entryId) &&
+        isValidSoapEntry(incoming(), userId) &&
+        incoming().userId == existing().userId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'reference', 'book', 'chapter', 'verseStart', 'verseEnd',
+          'scriptureText', 'observationGuide', 'observationNote',
+          'applicationGuide', 'applicationNote', 'prayerGuide', 'prayerNote',
+          'contextSummary', 'keyWords', 'godCharacter', 'promiseOrCommand',
+          'source', 'updatedAt'
+        ]);
+
+      allow delete: if isOwner(userId) && isValidId(entryId);
+    }
+
+    match /users/{userId}/favorites/{favoriteId} {
+      allow list: if isOwner(userId);
+      allow get: if isOwner(userId) && isValidId(favoriteId);
+
+      allow create: if isOwner(userId) &&
+        isValidId(favoriteId) &&
+        incoming().keys().hasAll([
+          'userId', 'reference', 'book', 'chapter', 'verseStart', 'verseEnd',
+          'scriptureText', 'createdAt', 'updatedAt'
+        ]) &&
+        incoming().keys().hasOnly([
+          'userId', 'reference', 'book', 'chapter', 'verseStart', 'verseEnd',
+          'scriptureText', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidFavoriteVerse(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+        isValidId(favoriteId) &&
+        isValidFavoriteVerse(incoming(), userId) &&
+        incoming().userId == existing().userId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'reference', 'book', 'chapter', 'verseStart', 'verseEnd',
+          'scriptureText', 'updatedAt'
+        ]);
+
+      allow delete: if isOwner(userId) && isValidId(favoriteId);
+    }
+
+    match /users/{userId}/profile/{docId} {
+      allow list: if isOwner(userId);
+      allow get: if isOwner(userId) && docId == 'stats';
+
+      allow create: if isOwner(userId) &&
+        docId == 'stats' &&
+        incoming().keys().hasAll([
+          'userId', 'currentStreak', 'bestStreak', 'totalStudies',
+          'lastStudyEpochDay', 'createdAt', 'updatedAt'
+        ]) &&
+        incoming().keys().hasOnly([
+          'userId', 'currentStreak', 'bestStreak', 'totalStudies',
+          'lastStudyEpochDay', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidUserStats(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+        docId == 'stats' &&
+        isValidUserStats(incoming(), userId) &&
+        incoming().userId == existing().userId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'currentStreak', 'bestStreak', 'totalStudies',
+          'lastStudyEpochDay', 'updatedAt'
+        ]);
+
+      allow delete: if isOwner(userId) && docId == 'stats';
+    }
+  }
+}

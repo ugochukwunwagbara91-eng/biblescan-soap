@@ -1,0 +1,46 @@
+name: Publish BibleScan SOAP Debug APK
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'apk-distribution/app-debug.apk'
+      - 'apk-distribution/app-debug.apk.sha256'
+      - 'apk-distribution/BUILD-INFO.txt'
+      - '.github/workflows/publish-apk.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify prebuilt APK and SHA-256 checksum
+        run: |
+          set -euo pipefail
+          test -f apk-distribution/app-debug.apk
+          test -f apk-distribution/app-debug.apk.sha256
+          test -f apk-distribution/BUILD-INFO.txt
+          cd apk-distribution
+          sha256sum -c app-debug.apk.sha256
+          ls -lh app-debug.apk
+
+      - name: Publish or update permanent latest GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: BibleScan SOAP — Latest Debug APK
+          body_path: apk-distribution/BUILD-INFO.txt
+          draft: false
+          prerelease: false
+          make_latest: true
+          files: |
+            apk-distribution/app-debug.apk
+            apk-distribution/app-debug.apk.sha256
+            apk-distribution/BUILD-INFO.txt

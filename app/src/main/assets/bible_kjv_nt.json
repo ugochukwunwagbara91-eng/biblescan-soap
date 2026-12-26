@@ -1,0 +1,153 @@
+[
+  {"b":"Matthew","c":5,"v":3,"t":"Blessed are the poor in spirit: for theirs is the kingdom of heaven."},
+  {"b":"Matthew","c":5,"v":4,"t":"Blessed are they that mourn: for they shall be comforted."},
+  {"b":"Matthew","c":5,"v":5,"t":"Blessed are the meek: for they shall inherit the earth."},
+  {"b":"Matthew","c":5,"v":6,"t":"Blessed are they which do hunger and thirst after righteousness: for they shall be filled."},
+  {"b":"Matthew","c":5,"v":7,"t":"Blessed are the merciful: for they shall obtain mercy."},
+  {"b":"Matthew","c":5,"v":8,"t":"Blessed are the pure in heart: for they shall see God."},
+  {"b":"Matthew","c":5,"v":9,"t":"Blessed are the peacemakers: for they shall be called the children of God."},
+  {"b":"Matthew","c":5,"v":14,"t":"Ye are the light of the world. A city that is set on an hill cannot be hid."},
+  {"b":"Matthew","c":5,"v":16,"t":"Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven."},
+
+  {"b":"Matthew","c":6,"v":9,"t":"After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name."},
+  {"b":"Matthew","c":6,"v":10,"t":"Thy kingdom come. Thy will be done in earth, as it is in heaven."},
+  {"b":"Matthew","c":6,"v":11,"t":"Give us this day our daily bread."},
+  {"b":"Matthew","c":6,"v":12,"t":"And forgive us our debts, as we forgive our debtors."},
+  {"b":"Matthew","c":6,"v":13,"t":"And lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen."},
+  {"b":"Matthew","c":6,"v":33,"t":"But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you."},
+  {"b":"Matthew","c":6,"v":34,"t":"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof."},
+
+  {"b":"Matthew","c":7,"v":7,"t":"Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you:"},
+  {"b":"Matthew","c":7,"v":8,"t":"For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened."},
+
+  {"b":"Matthew","c":11,"v":28,"t":"Come unto me, all ye that labour and are heavy laden, and I will give you rest."},
+  {"b":"Matthew","c":11,"v":29,"t":"Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls."},
+  {"b":"Matthew","c":11,"v":30,"t":"For my yoke is easy, and my burden is light."},
+
+  {"b":"Matthew","c":28,"v":18,"t":"And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth."},
+  {"b":"Matthew","c":28,"v":19,"t":"Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:"},
+  {"b":"Matthew","c":28,"v":20,"t":"Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen."},
+
+  {"b":"Luke","c":2,"v":10,"t":"And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people."},
+  {"b":"Luke","c":2,"v":11,"t":"For unto you is born this day in the city of David a Saviour, which is Christ the Lord."},
+  {"b":"Luke","c":2,"v":14,"t":"Glory to God in the highest, and on earth peace, good will toward men."},
+
+  {"b":"John","c":1,"v":1,"t":"In the beginning was the Word, and the Word was with God, and the Word was God."},
+  {"b":"John","c":1,"v":2,"t":"The same was in the beginning with God."},
+  {"b":"John","c":1,"v":3,"t":"All things were made by him; and without him was not any thing made that was made."},
+  {"b":"John","c":1,"v":4,"t":"In him was life; and the life was the light of men."},
+  {"b":"John","c":1,"v":5,"t":"And the light shineth in darkness; and the darkness comprehended it not."},
+  {"b":"John","c":1,"v":12,"t":"But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:"},
+  {"b":"John","c":1,"v":14,"t":"And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth."},
+
+  {"b":"John","c":3,"v":14,"t":"And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up:"},
+  {"b":"John","c":3,"v":15,"t":"That whosoever believeth in him should not perish, but have eternal life."},
+  {"b":"John","c":3,"v":16,"t":"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."},
+  {"b":"John","c":3,"v":17,"t":"For God sent not his Son into the world to condemn the world; but that the world through him might be saved."},
+  {"b":"John","c":3,"v":18,"t":"He that believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed in the name of the only begotten Son of God."},
+
+  {"b":"John","c":10,"v":10,"t":"The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly."},
+  {"b":"John","c":10,"v":11,"t":"I am the good shepherd: the good shepherd giveth his life for the sheep."},
+  {"b":"John","c":10,"v":14,"t":"I am the good shepherd, and know my sheep, and am known of mine."},
+  {"b":"John","c":10,"v":27,"t":"My sheep hear my voice, and I know them, and they follow me:"},
+  {"b":"John","c":10,"v":28,"t":"And I give unto them eternal life; and they shall never perish, neither shall any man pluck them out of my hand."},
+
+  {"b":"John","c":14,"v":1,"t":"Let not your heart be troubled: ye believe in God, believe also in me."},
+  {"b":"John","c":14,"v":2,"t":"In my Father's house are many mansions: if it were not so, I would have told you. I go to prepare a place for you."},
+  {"b":"John","c":14,"v":6,"t":"Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me."},
+  {"b":"John","c":14,"v":27,"t":"Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid."},
+
+  {"b":"John","c":15,"v":4,"t":"Abide in me, and I in you. As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me."},
+  {"b":"John","c":15,"v":5,"t":"I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing."},
+  {"b":"John","c":15,"v":7,"t":"If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you."},
+  {"b":"John","c":15,"v":12,"t":"This is my commandment, That ye love one another, as I have loved you."},
+
+  {"b":"Romans","c":5,"v":1,"t":"Therefore being justified by faith, we have peace with God through our Lord Jesus Christ:"},
+  {"b":"Romans","c":5,"v":8,"t":"But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us."},
+
+  {"b":"Romans","c":8,"v":1,"t":"There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit."},
+  {"b":"Romans","c":8,"v":26,"t":"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered."},
+  {"b":"Romans","c":8,"v":27,"t":"And he that searcheth the hearts knoweth what is the mind of the Spirit, because he maketh intercession for the saints according to the will of God."},
+  {"b":"Romans","c":8,"v":28,"t":"And we know that all things work together for good to them that love God, to them who are the called according to his purpose."},
+  {"b":"Romans","c":8,"v":29,"t":"For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren."},
+  {"b":"Romans","c":8,"v":31,"t":"What shall we then say to these things? If God be for us, who can be against us?"},
+  {"b":"Romans","c":8,"v":37,"t":"Nay, in all these things we are more than conquerors through him that loved us."},
+  {"b":"Romans","c":8,"v":38,"t":"For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come,"},
+  {"b":"Romans","c":8,"v":39,"t":"Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord."},
+
+  {"b":"Romans","c":12,"v":1,"t":"I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service."},
+  {"b":"Romans","c":12,"v":2,"t":"And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God."},
+  {"b":"Romans","c":12,"v":12,"t":"Rejoicing in hope; patient in tribulation; continuing instant in prayer;"},
+
+  {"b":"1 Corinthians","c":13,"v":1,"t":"Though I speak with the tongues of men and of angels, and have not charity, I am become as sounding brass, or a tinkling cymbal."},
+  {"b":"1 Corinthians","c":13,"v":2,"t":"And though I have the gift of prophecy, and understand all mysteries, and all knowledge; and though I have all faith, so that I could remove mountains, and have not charity, I am nothing."},
+  {"b":"1 Corinthians","c":13,"v":3,"t":"And though I bestow all my goods to feed the poor, and though I give my body to be burned, and have not charity, it profiteth me nothing."},
+  {"b":"1 Corinthians","c":13,"v":4,"t":"Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,"},
+  {"b":"1 Corinthians","c":13,"v":5,"t":"Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil;"},
+  {"b":"1 Corinthians","c":13,"v":6,"t":"Rejoiceth not in iniquity, but rejoiceth in the truth;"},
+  {"b":"1 Corinthians","c":13,"v":7,"t":"Beareth all things, believeth all things, hopeth all things, endureth all things."},
+  {"b":"1 Corinthians","c":13,"v":8,"t":"Charity never faileth: but whether there be prophecies, they shall fail; whether there be tongues, they shall cease; whether there be knowledge, it shall vanish away."},
+  {"b":"1 Corinthians","c":13,"v":13,"t":"And now abideth faith, hope, charity, these three; but the greatest of these is charity."},
+
+  {"b":"2 Corinthians","c":5,"v":17,"t":"Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."},
+  {"b":"2 Corinthians","c":12,"v":9,"t":"And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me."},
+
+  {"b":"Galatians","c":5,"v":22,"t":"But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,"},
+  {"b":"Galatians","c":5,"v":23,"t":"Meekness, temperance: against such there is no law."},
+
+  {"b":"Ephesians","c":2,"v":8,"t":"For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:"},
+  {"b":"Ephesians","c":2,"v":9,"t":"Not of works, lest any man should boast."},
+  {"b":"Ephesians","c":2,"v":10,"t":"For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them."},
+
+  {"b":"Ephesians","c":6,"v":10,"t":"Finally, my brethren, be strong in the Lord, and in the power of his might."},
+  {"b":"Ephesians","c":6,"v":11,"t":"Put on the whole armour of God, that ye may be able to stand against the wiles of the devil."},
+
+  {"b":"Philippians","c":4,"v":4,"t":"Rejoice in the Lord alway: and again I say, Rejoice."},
+  {"b":"Philippians","c":4,"v":6,"t":"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God."},
+  {"b":"Philippians","c":4,"v":7,"t":"And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus."},
+  {"b":"Philippians","c":4,"v":8,"t":"Finally, brethren, whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things."},
+  {"b":"Philippians","c":4,"v":13,"t":"I can do all things through Christ which strengtheneth me."},
+  {"b":"Philippians","c":4,"v":19,"t":"But my God shall supply all your need according to his riches in glory by Christ Jesus."},
+
+  {"b":"Colossians","c":3,"v":12,"t":"Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering;"},
+  {"b":"Colossians","c":3,"v":13,"t":"Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye."},
+  {"b":"Colossians","c":3,"v":14,"t":"And above all these things put on charity, which is the bond of perfectness."},
+  {"b":"Colossians","c":3,"v":15,"t":"And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful."},
+  {"b":"Colossians","c":3,"v":23,"t":"And whatsoever ye do, do it heartily, as to the Lord, and not unto men;"},
+
+  {"b":"1 Thessalonians","c":5,"v":16,"t":"Rejoice evermore."},
+  {"b":"1 Thessalonians","c":5,"v":17,"t":"Pray without ceasing."},
+  {"b":"1 Thessalonians","c":5,"v":18,"t":"In every thing give thanks: for this is the will of God in Christ Jesus concerning you."},
+
+  {"b":"2 Timothy","c":1,"v":7,"t":"For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind."},
+  {"b":"2 Timothy","c":3,"v":16,"t":"All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:"},
+  {"b":"2 Timothy","c":3,"v":17,"t":"That the man of God may be perfect, throughly furnished unto all good works."},
+
+  {"b":"Hebrews","c":4,"v":12,"t":"For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart."},
+  {"b":"Hebrews","c":4,"v":16,"t":"Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need."},
+
+  {"b":"Hebrews","c":11,"v":1,"t":"Now faith is the substance of things hoped for, the evidence of things not seen."},
+  {"b":"Hebrews","c":11,"v":6,"t":"But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him."},
+
+  {"b":"Hebrews","c":12,"v":1,"t":"Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,"},
+  {"b":"Hebrews","c":12,"v":2,"t":"Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God."},
+
+  {"b":"James","c":1,"v":2,"t":"My brethren, count it all joy when ye fall into divers temptations;"},
+  {"b":"James","c":1,"v":5,"t":"If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him."},
+  {"b":"James","c":1,"v":17,"t":"Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning."},
+  {"b":"James","c":1,"v":22,"t":"But be ye doers of the word, and not hearers only, deceiving your own selves."},
+
+  {"b":"1 Peter","c":5,"v":6,"t":"Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time:"},
+  {"b":"1 Peter","c":5,"v":7,"t":"Casting all your care upon him; for he careth for you."},
+
+  {"b":"1 John","c":1,"v":7,"t":"But if we walk in the light, as he is in the light, we have fellowship one with another, and the blood of Jesus Christ his Son cleanseth us from all sin."},
+  {"b":"1 John","c":1,"v":9,"t":"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness."},
+
+  {"b":"1 John","c":4,"v":7,"t":"Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God."},
+  {"b":"1 John","c":4,"v":8,"t":"He that loveth not knoweth not God; for God is love."},
+  {"b":"1 John","c":4,"v":18,"t":"There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love."},
+  {"b":"1 John","c":4,"v":19,"t":"We love him, because he first loved us."},
+
+  {"b":"Revelation","c":21,"v":4,"t":"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away."},
+  {"b":"Revelation","c":21,"v":5,"t":"And he that sat upon the throne said, Behold, I make all things new. And he said unto me, Write: for these words are true and faithful."}
+]

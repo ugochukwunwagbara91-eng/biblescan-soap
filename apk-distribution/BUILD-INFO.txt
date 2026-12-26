@@ -1,0 +1,17 @@
+App Name: BibleScan SOAP
+Application ID: com.aistudio.biblescansoap.kvwmrx
+versionCode: 1
+versionName: 1.0
+minSdk: 24
+targetSdk: 37
+compileSdk: 37
+APK File: app-debug.apk
+APK File Size: 75538112 bytes (72.04 MB)
+SHA-256: 6cbf320cbc49635e04e51741ea2b1a0096657d96b02d9334243c1b930a01caff
+Build Date (UTC): 2026-12-26T05:21:47Z
+Build type: debug
+Signing Scheme Verified: APK Signature Scheme v2 (1 signer)
+Launchable Activity: com.example.MainActivity
+Bundled Offline Bible Assets: bible_kjv_ot.json, bible_kjv_nt.json
+Firebase Cloud Sync: Enabled (project gen-lang-client-0796973736, Firestore + Google Sign-In)
+Permissions (from APK): android.permission.CAMERA, android.permission.INTERNET, android.permission.ACCESS_NETWORK_STATE, android.permission.USE_BIOMETRIC, android.permission.USE_FINGERPRINT, com.google.android.providers.gsf.permission.READ_GSERVICES, com.aistudio.biblescansoap.kvwmrx.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION

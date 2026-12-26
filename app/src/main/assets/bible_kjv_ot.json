@@ -1,0 +1,133 @@
+[
+  {"b":"Genesis","c":1,"v":1,"t":"In the beginning God created the heaven and the earth."},
+  {"b":"Genesis","c":1,"v":2,"t":"And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters."},
+  {"b":"Genesis","c":1,"v":3,"t":"And God said, Let there be light: and there was light."},
+  {"b":"Genesis","c":1,"v":4,"t":"And God saw the light, that it was good: and God divided the light from the darkness."},
+  {"b":"Genesis","c":1,"v":5,"t":"And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day."},
+  {"b":"Genesis","c":1,"v":26,"t":"And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth."},
+  {"b":"Genesis","c":1,"v":27,"t":"So God created man in his own image, in the image of God created he him; male and female created he them."},
+  {"b":"Genesis","c":1,"v":28,"t":"And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth."},
+  {"b":"Genesis","c":1,"v":31,"t":"And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day."},
+
+  {"b":"Joshua","c":1,"v":5,"t":"There shall not any man be able to stand before thee all the days of thy life: as I was with Moses, so I will be with thee: I will not fail thee, nor forsake thee."},
+  {"b":"Joshua","c":1,"v":6,"t":"Be strong and of a good courage: for unto this people shalt thou divide for an inheritance the land, which I sware unto their fathers to give them."},
+  {"b":"Joshua","c":1,"v":7,"t":"Only be thou strong and very courageous, that thou mayest observe to do according to all the law, which Moses my servant commanded thee: turn not from it to the right hand or to the left, that thou mayest prosper whithersoever thou goest."},
+  {"b":"Joshua","c":1,"v":8,"t":"This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success."},
+  {"b":"Joshua","c":1,"v":9,"t":"Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."},
+
+  {"b":"Psalms","c":1,"v":1,"t":"Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful."},
+  {"b":"Psalms","c":1,"v":2,"t":"But his delight is in the law of the LORD; and in his law doth he meditate day and night."},
+  {"b":"Psalms","c":1,"v":3,"t":"And he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper."},
+  {"b":"Psalms","c":1,"v":4,"t":"The ungodly are not so: but are like the chaff which the wind driveth away."},
+  {"b":"Psalms","c":1,"v":5,"t":"Therefore the ungodly shall not stand in the judgment, nor sinners in the congregation of the righteous."},
+  {"b":"Psalms","c":1,"v":6,"t":"For the LORD knoweth the way of the righteous: but the way of the ungodly shall perish."},
+
+  {"b":"Psalms","c":19,"v":1,"t":"The heavens declare the glory of God; and the firmament sheweth his handywork."},
+  {"b":"Psalms","c":19,"v":7,"t":"The law of the LORD is perfect, converting the soul: the testimony of the LORD is sure, making wise the simple."},
+  {"b":"Psalms","c":19,"v":8,"t":"The statutes of the LORD are right, rejoicing the heart: the commandment of the LORD is pure, enlightening the eyes."},
+  {"b":"Psalms","c":19,"v":14,"t":"Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer."},
+
+  {"b":"Psalms","c":23,"v":1,"t":"The LORD is my shepherd; I shall not want."},
+  {"b":"Psalms","c":23,"v":2,"t":"He maketh me to lie down in green pastures: he leadeth me beside the still waters."},
+  {"b":"Psalms","c":23,"v":3,"t":"He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake."},
+  {"b":"Psalms","c":23,"v":4,"t":"Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me."},
+  {"b":"Psalms","c":23,"v":5,"t":"Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over."},
+  {"b":"Psalms","c":23,"v":6,"t":"Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever."},
+
+  {"b":"Psalms","c":27,"v":1,"t":"The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?"},
+  {"b":"Psalms","c":27,"v":4,"t":"One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to enquire in his temple."},
+  {"b":"Psalms","c":27,"v":13,"t":"I had fainted, unless I had believed to see the goodness of the LORD in the land of the living."},
+  {"b":"Psalms","c":27,"v":14,"t":"Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD."},
+
+  {"b":"Psalms","c":34,"v":4,"t":"I sought the LORD, and he heard me, and delivered me from all my fears."},
+  {"b":"Psalms","c":34,"v":8,"t":"O taste and see that the LORD is good: blessed is the man that trusteth in him."},
+  {"b":"Psalms","c":34,"v":17,"t":"The righteous cry, and the LORD heareth, and delivereth them out of all their troubles."},
+  {"b":"Psalms","c":34,"v":18,"t":"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit."},
+
+  {"b":"Psalms","c":46,"v":1,"t":"God is our refuge and strength, a very present help in trouble."},
+  {"b":"Psalms","c":46,"v":2,"t":"Therefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea;"},
+  {"b":"Psalms","c":46,"v":5,"t":"God is in the midst of her; she shall not be moved: God shall help her, and that right early."},
+  {"b":"Psalms","c":46,"v":10,"t":"Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth."},
+  {"b":"Psalms","c":46,"v":11,"t":"The LORD of hosts is with us; the God of Jacob is our refuge. Selah."},
+
+  {"b":"Psalms","c":51,"v":1,"t":"Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions."},
+  {"b":"Psalms","c":51,"v":10,"t":"Create in me a clean heart, O God; and renew a right spirit within me."},
+  {"b":"Psalms","c":51,"v":11,"t":"Cast me not away from thy presence; and take not thy holy spirit from me."},
+  {"b":"Psalms","c":51,"v":12,"t":"Restore unto me the joy of thy salvation; and uphold me with thy free spirit."},
+  {"b":"Psalms","c":51,"v":17,"t":"The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, thou wilt not despise."},
+
+  {"b":"Psalms","c":91,"v":1,"t":"He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty."},
+  {"b":"Psalms","c":91,"v":2,"t":"I will say of the LORD, He is my refuge and my fortress: my God; in him will I trust."},
+  {"b":"Psalms","c":91,"v":4,"t":"He shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler."},
+  {"b":"Psalms","c":91,"v":11,"t":"For he shall give his angels charge over thee, to keep thee in all thy ways."},
+  {"b":"Psalms","c":91,"v":15,"t":"He shall call upon me, and I will answer him: I will be with him in trouble; I will deliver him, and honour him."},
+
+  {"b":"Psalms","c":100,"v":1,"t":"Make a joyful noise unto the LORD, all ye lands."},
+  {"b":"Psalms","c":100,"v":2,"t":"Serve the LORD with gladness: come before his presence with singing."},
+  {"b":"Psalms","c":100,"v":3,"t":"Know ye that the LORD he is God: it is he that hath made us, and not we ourselves; we are his people, and the sheep of his pasture."},
+  {"b":"Psalms","c":100,"v":4,"t":"Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name."},
+  {"b":"Psalms","c":100,"v":5,"t":"For the LORD is good; his mercy is everlasting; and his truth endureth to all generations."},
+
+  {"b":"Psalms","c":103,"v":1,"t":"Bless the LORD, O my soul: and all that is within me, bless his holy name."},
+  {"b":"Psalms","c":103,"v":2,"t":"Bless the LORD, O my soul, and forget not all his benefits:"},
+  {"b":"Psalms","c":103,"v":3,"t":"Who forgiveth all thine iniquities; who healeth all thy diseases;"},
+  {"b":"Psalms","c":103,"v":8,"t":"The LORD is merciful and gracious, slow to anger, and plenteous in mercy."},
+  {"b":"Psalms","c":103,"v":11,"t":"For as the heaven is high above the earth, so great is his mercy toward them that fear him."},
+  {"b":"Psalms","c":103,"v":12,"t":"As far as the east is from the west, so far hath he removed our transgressions from us."},
+
+  {"b":"Psalms","c":119,"v":9,"t":"Wherewithal shall a young man cleanse his way? by taking heed thereto according to thy word."},
+  {"b":"Psalms","c":119,"v":11,"t":"Thy word have I hid in mine heart, that I might not sin against thee."},
+  {"b":"Psalms","c":119,"v":105,"t":"Thy word is a lamp unto my feet, and a light unto my path."},
+  {"b":"Psalms","c":119,"v":130,"t":"The entrance of thy words giveth light; it giveth understanding unto the simple."},
+
+  {"b":"Psalms","c":121,"v":1,"t":"I will lift up mine eyes unto the hills, from whence cometh my help."},
+  {"b":"Psalms","c":121,"v":2,"t":"My help cometh from the LORD, which made heaven and earth."},
+  {"b":"Psalms","c":121,"v":3,"t":"He will not suffer thy foot to be moved: he that keepeth thee will not slumber."},
+  {"b":"Psalms","c":121,"v":4,"t":"Behold, he that keepeth Israel shall neither slumber nor sleep."},
+  {"b":"Psalms","c":121,"v":5,"t":"The LORD is thy keeper: the LORD is thy shade upon thy right hand."},
+  {"b":"Psalms","c":121,"v":6,"t":"The sun shall not smite thee by day, nor the moon by night."},
+  {"b":"Psalms","c":121,"v":7,"t":"The LORD shall preserve thee from all evil: he shall preserve thy soul."},
+  {"b":"Psalms","c":121,"v":8,"t":"The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore."},
+
+  {"b":"Psalms","c":139,"v":1,"t":"O LORD, thou hast searched me, and known me."},
+  {"b":"Psalms","c":139,"v":14,"t":"I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well."},
+  {"b":"Psalms","c":139,"v":23,"t":"Search me, O God, and know my heart: try me, and know my thoughts:"},
+  {"b":"Psalms","c":139,"v":24,"t":"And see if there be any wicked way in me, and lead me in the way everlasting."},
+
+  {"b":"Proverbs","c":3,"v":1,"t":"My son, forget not my law; but let thine heart keep my commandments:"},
+  {"b":"Proverbs","c":3,"v":3,"t":"Let not mercy and truth forsake thee: bind them about thy neck; write them upon the table of thine heart:"},
+  {"b":"Proverbs","c":3,"v":4,"t":"So shalt thou find favour and good understanding in the sight of God and man."},
+  {"b":"Proverbs","c":3,"v":5,"t":"Trust in the LORD with all thine heart; and lean not unto thine own understanding."},
+  {"b":"Proverbs","c":3,"v":6,"t":"In all thy ways acknowledge him, and he shall direct thy paths."},
+  {"b":"Proverbs","c":3,"v":7,"t":"Be not wise in thine own eyes: fear the LORD, and depart from evil."},
+
+  {"b":"Proverbs","c":4,"v":23,"t":"Keep thy heart with all diligence; for out of it are the issues of life."},
+  {"b":"Proverbs","c":16,"v":3,"t":"Commit thy works unto the LORD, and thy thoughts shall be established."},
+  {"b":"Proverbs","c":16,"v":9,"t":"A man's heart deviseth his way: but the LORD directeth his steps."},
+  {"b":"Proverbs","c":18,"v":10,"t":"The name of the LORD is a strong tower: the righteous runneth into it, and is safe."},
+
+  {"b":"Isaiah","c":26,"v":3,"t":"Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee."},
+  {"b":"Isaiah","c":40,"v":28,"t":"Hast thou not known? hast thou not heard, that the everlasting God, the LORD, the Creator of the ends of the earth, fainteth not, neither is weary? there is no searching of his understanding."},
+  {"b":"Isaiah","c":40,"v":29,"t":"He giveth power to the faint; and to them that have no might he increaseth strength."},
+  {"b":"Isaiah","c":40,"v":30,"t":"Even the youths shall faint and be weary, and the young men shall utterly fall:"},
+  {"b":"Isaiah","c":40,"v":31,"t":"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."},
+
+  {"b":"Isaiah","c":41,"v":10,"t":"Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."},
+  {"b":"Isaiah","c":41,"v":13,"t":"For I the LORD thy God will hold thy right hand, saying unto thee, Fear not; I will help thee."},
+
+  {"b":"Isaiah","c":53,"v":3,"t":"He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not."},
+  {"b":"Isaiah","c":53,"v":4,"t":"Surely he hath borne our griefs, and carried our sorrows: yet we did esteem him stricken, smitten of God, and afflicted."},
+  {"b":"Isaiah","c":53,"v":5,"t":"But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed."},
+  {"b":"Isaiah","c":53,"v":6,"t":"All we like sheep have gone astray; we have turned every one to his own way; and the LORD hath laid on him the iniquity of us all."},
+
+  {"b":"Jeremiah","c":29,"v":11,"t":"For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."},
+  {"b":"Jeremiah","c":29,"v":12,"t":"Then shall ye call upon me, and ye shall go and pray unto me, and I will hearken unto you."},
+  {"b":"Jeremiah","c":29,"v":13,"t":"And ye shall seek me, and find me, when ye shall search for me with all your heart."},
+
+  {"b":"Lamentations","c":3,"v":21,"t":"This I recall to my mind, therefore have I hope."},
+  {"b":"Lamentations","c":3,"v":22,"t":"It is of the LORD'S mercies that we are not consumed, because his compassions fail not."},
+  {"b":"Lamentations","c":3,"v":23,"t":"They are new every morning: great is thy faithfulness."},
+  {"b":"Lamentations","c":3,"v":24,"t":"The LORD is my portion, saith my soul; therefore will I hope in him."},
+
+  {"b":"Micah","c":6,"v":8,"t":"He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?"}
+]
